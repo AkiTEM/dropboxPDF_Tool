@@ -21,7 +21,7 @@ from PIL import Image
 import traceback
 
 # Configuração do Token Dropbox
-DROPBOX_TOKEN = "sl.u.AGThzOlrmpmwJq29JePne9xEaI226JRNtAw4I6PpXn3AI1Q_z5IrGsQ6lpHrI2dcVIlcTRy-qFcuXshKEI0Ctbj-MUBehERZRe75ofohFwobHACQJErl60hRT3clDRmgQSm3JGkQZTIHD2769Kw1RQaDb83sPONV7Kzm-MR-lHW5HOTOryJQ__D5k5CWk1VJp5DyRIRYRdguAOi40pB30JNZBUAjT-7WiSJp9zyOMTHVrS2k6SQxxzIQUsKNTlDWSMSFPXTArNIBCfTGPNHyZL2w5MmtuT0FSh4-RahVYBD0CxZTFawmVymsmtOEUlHBJ7npkNQcAstg4DGrt_RxSdVSObDYSDr3EH-dkm00GRLo7B9UQTRhtMABsRR95bzfGPNvbZ6Y-h1QI9QevxH9zPkrOFxYfXRVevAzHxCH1TJhIGCGZ2ofgLt6brRwiyDBU4cywb1RYLVUYROZZISWcVrpoRCVd91SxJmUpxlEuBKmvaX7wMDWoxgXyifdhtLmKz2sHUkg-xDGrAOdN_X975MbW9siyotIwBfzGTfdoDFGJy60fCgXq-hZHVLq_tGHWRARrS97sjKduft_MtulY-qRfAon6QK317co6QL1jgy730RxG-XxuPslsJQcs3BksivOfeZmoPRDv-jf6eCDc2LHFtuugqs8CJ0dCNw9XxZi0Pf_ZWsBVkevBoSBsfDe6q804oPBrRorcnyNso44dCum1BNFK94efFNitPAR7h5sY_NKVoD0CVQGt9_4oRPiUy_hE4K7Aoc69xXslLU-GMhGnd8JIsio5LsTfk6ctXlwkt7urkE4QYxzSaa-5RxJ3gtcnvg00d8oNQCMy3xFmw352wz7Lt4C-b7_r34GRJBliHD-hYXp0Yab4ODZDi3vXVT0EuaslobOXMsHTZeA9JzVIKmzWQ77bh8riRF1BnDgOet7G0md36P510gBeZewuhLz7fZ3YsY1mjElB6uE88pCOtOTxfLQ6hr1yNrBmVDIfbsa34ybS7l8dFzW53TcrxSyALKhJH5P-qZmP_nQH1Xbw5NL3xC8gugOpVaKrikJJkzYZYwo0JcIllptYqPsj8InIElNiELTnf2VAIAEooOEMkgt0eHIPHAn6X5MTMdEtO5eitOS9BLIX6V5kJpgxq9RKsAs98bwmExbc2M_9iCrvtQLCkvPhHjhGlGc5WgCjWzEBKuCCQ7EdMuJz5UJH0Q-IeEfFPhxovxi2iBCoI-Z8ELakndnPcOPCmKDCEg5sCgHJVTQeGD6FAcg8AVZOQhJtfBk5yyRx08Y0TcyLfr1AKF9Cq3OvRy5eGtnbXVLXs44QqGMVVLoaEXIVP01VKI"
+DROPBOX_TOKEN = "sl.u.AGRUDT7EkXJRh0ox7SpL47XpgFiZOX6PBGsKqLjBt9B3LaytgBanDzx9AEBddKIBcQpe9CAWLKfilHJ87BBFSOJEU2shOki40o9nDj6QzPCCnpSL1FMm0-1_hrghc_h6XV9IahxEyIBrRnjvAMdGxExgn_mWMlaMiIeX4ex7TKHxX1PSMf8jX3ECQk6lzYHNneHNXJaKLG1zX6H0x_XJZr_lzoKoz-lEkN8YiGWZLTHW8MbH2yvYFHUKwWGl0-j3-W6o5ExnNE-T_qZ-7nZCY6M8sljnfMYtpIXDBwS40cnGDpK5XVClqtYCrsis_eny4idJHG3WcArW7yG43l37VggEibGvqOyyzoz5HjLleBxnjvBzi7BQ_kM0VHq-bkMUp6t01Oq9nMQ94VdJZbj68sVvnftoufNb6ETrdsxyYNHqZkScf_VjPDPfSD0_r887d-EGqpOLcs9WftmH3NgyYjcnkXgI2zIjCnCN29E0_262OfYJQy9XXcPwdmU269DFxKbQPhOiiAv_O3bG356nqcG4QWXvwmQvUO_WxzJG05T9VotCX282E0DmwWOJkKjepY8EyLkuZZeLWz3ZyAMScfoiaq_dlLetgk48DsziLNfJstftIjBYa2mouUVeGLnrBhzFv65NuUpBq9Hc3LG-K45-8Pn_JGHx7Ork-eQwvME_PONeAxXe90JWeMFe08_Na06Mxw44TuReNpgIXGZPjKgyxRjxRQw5blMwyKNbFiAtQi5u1Cx3nPdmYAo-mQKxxt3WgODiBws_GpimQ9z0kjRHuS2yrIQ-nOtsan56eR7YozKqdFyn1dEYcloBXW7CAUtCOO4uNq2vaJ4KU5JAPnAn43Tq8DFoFwm1yN81AQOS4aKsX8ZNAtxjNUGR1B27g5o_pxGxCr8nOWjkA2CJyRINhwG7gEXtZheOchk1nDJQuaNvbIhGIY7SlGhSgoMWKRT6_zfuaP9PrIBWX8N6Xay9j2oqC5V_BfUq548wYIdF-n68cwX5o7wv12euMS_EEemOOKvG_vlr_DGrFXJB_ibXLRxfaEGL8Sa-eFJqV8UY9HgEu2Jw2ODPpVxNSylOIJDNwZfMQ9Pw_EQsqLUlJs2ZvRYGtKPiDpSYww2yEa2dHOWI2ZuzxuAIE4gUTnlOrkz-5Bqv2k-sV2GLcqpxucxGuhEr9KGFh3L8pmm8EVXSUhevs5n0Z1MA5-gY1NRItQ3E7bEGmmZqXGnry0yS7wtq0MuldKUBPOFwclPhUxNYjxx1gwJuSTWMl9EQ88y065wduT7iQRBwRRp7lcGn3U4Kv-4aJ83u12N2kppqFTcLUtWdxXuVZuaf9kPWLiz5i3I"
 
 def load_external_token():
     """Carrega token externo se estiver rodando como executável compilado"""
@@ -61,8 +61,9 @@ class DropboxPDFApp:
     def __init__(self, root):
         self.root = root
         self.root.title("📁 Dropbox Uploader + PDF Converter")
-        self.root.geometry("600x550")
+        self.root.geometry("700x700")
         self.root.resizable(False, False)
+        self.root.configure(bg='#F5F5F5')
         
         # Variáveis de controle
         self.files_to_upload = []
@@ -103,129 +104,195 @@ class DropboxPDFApp:
         
         # Frame principal
         main_frame = Frame(self.root, bg='#F5F5F5')
-        main_frame.pack(fill='both', expand=True, padx=10, pady=10)
+        main_frame.pack(fill='both', expand=True, padx=15, pady=15)
         
-        # Título
-        title_label = Label(main_frame, 
+        # Cabeçalho com título
+        header_frame = Frame(main_frame, bg='#FFFFFF', relief='flat')
+        header_frame.pack(fill='x', pady=(0, 15))
+        
+        title_label = Label(header_frame, 
                            text="📁 Dropbox Uploader + PDF Converter",
-                           font=('Segoe UI', 14, 'bold'),
-                           bg='#F5F5F5',
-                           fg='#333333')
-        title_label.pack(pady=(0, 10))
+                           font=('Segoe UI', 16, 'bold'),
+                           bg='#FFFFFF',
+                           fg='#1976D2',
+                           pady=15)
+        title_label.pack()
         
-        # Área de Drag & Drop
+        # Área de Drag & Drop com design melhorado
         self.drop_frame = Frame(main_frame, 
-                               bg='white',
+                               bg='#FFFFFF',
                                relief='solid',
-                               borderwidth=2)
-        self.drop_frame.pack(fill='both', expand=True, pady=(0, 10))
+                               borderwidth=2,
+                               highlightbackground='#E0E0E0',
+                               highlightthickness=2)
+        self.drop_frame.pack(fill='x', pady=(0, 15))
         
-        drop_label = Label(self.drop_frame,
-                          text="🖱️ ARRASTE ARQUIVOS/PASTAS AQUI\n\nou clique em 'Selecionar Arquivos'",
-                          font=('Segoe UI', 12),
-                          bg='white',
-                          fg='#666666',
-                          justify='center')
-        drop_label.pack(expand=True)
+        # Container interno para centralizar conteúdo
+        drop_container = Frame(self.drop_frame, bg='#FFFFFF')
+        drop_container.pack(expand=False, padx=30, pady=25)
+        
+        # Ícone grande de upload
+        icon_label = Label(drop_container,
+                          text="📤",
+                          font=('Segoe UI', 56),
+                          bg='#FFFFFF',
+                          fg='#1976D2')
+        icon_label.pack(pady=(0, 10))
+        
+        # Título da área de drop
+        drop_title = Label(drop_container,
+                          text="Arraste arquivos ou pastas aqui",
+                          font=('Segoe UI', 13, 'bold'),
+                          bg='#FFFFFF',
+                          fg='#333333')
+        drop_title.pack(pady=(0, 4))
+        
+        # Texto descritivo
+        drop_desc = Label(drop_container,
+                         text="Ou clique em 'Selecionar' para escolher arquivos",
+                         font=('Segoe UI', 10),
+                         bg='#FFFFFF',
+                         fg='#757575')
+        drop_desc.pack(pady=(0, 8))
+        
+        # Formatos suportados
+        formats_label = Label(drop_container,
+                             text="Suporta: Todos os tipos de arquivo",
+                             font=('Segoe UI', 9),
+                             bg='#FFFFFF',
+                             fg='#9E9E9E')
+        formats_label.pack(pady=(0, 5))
         
         # Registrar Drag & Drop
         self.drop_frame.drop_target_register(DND_FILES)
         self.drop_frame.dnd_bind('<<Drop>>', self.handle_drop)
         
-        # Frame de botões
+        # Frame de botões principais
         button_frame = Frame(main_frame, bg='#F5F5F5')
-        button_frame.pack(fill='x', pady=(0, 10))
+        button_frame.pack(fill='x', pady=(0, 12))
         
-        # Botão Selecionar
+        # Botão Selecionar (pequeno, só ícone) - esquerda
         self.btn_select = Button(button_frame,
-                                text="📂 Selecionar",
-                                font=('Segoe UI', 10, 'bold'),
-                                bg='#2196F3',
-                                fg='white',
-                                activebackground='#1976D2',
-                                activeforeground='white',
-                                relief='flat',
-                                padx=15,
-                                pady=8,
+                                text="📂",
+                                font=('Segoe UI', 11),
+                                bg='#F5F5F5',
+                                fg='#555555',
+                                activebackground='#E0E0E0',
+                                activeforeground='#333333',
+                                relief='solid',
+                                borderwidth=1,
+                                padx=8,
+                                pady=6,
                                 cursor='hand2',
                                 command=self.select_files)
-        self.btn_select.pack(side='left', padx=(0, 5), expand=True, fill='x')
+        self.btn_select.pack(side='left', padx=(0, 4))
         
-        # Botão Upload
+        # Botão Upload (principal) - centro
         self.btn_upload = Button(button_frame,
-                                text="🚀 Upload",
+                                text="🚀  Enviar para Dropbox",
                                 font=('Segoe UI', 10, 'bold'),
                                 bg='#4CAF50',
                                 fg='white',
                                 activebackground='#388E3C',
                                 activeforeground='white',
                                 relief='flat',
-                                padx=15,
+                                padx=20,
                                 pady=8,
                                 cursor='hand2',
                                 command=self.start_upload)
-        self.btn_upload.pack(side='left', padx=5, expand=True, fill='x')
+        self.btn_upload.pack(side='left', expand=True, fill='x', padx=(0, 4))
         
-        # Botão JPG → PDF
-        self.btn_pdf = Button(button_frame,
-                             text="➕ JPG → PDF",
+        # Botão Token (pequeno, só ícone) - direita
+        self.btn_token = Button(button_frame,
+                               text="🔑",
+                               font=('Segoe UI', 11),
+                               bg='#F5F5F5',
+                               fg='#555555',
+                               activebackground='#E0E0E0',
+                               activeforeground='#333333',
+                               relief='solid',
+                               borderwidth=1,
+                               padx=8,
+                               pady=6,
+                               cursor='hand2',
+                               command=self.update_token)
+        self.btn_token.pack(side='left')
+        
+        # Frame para botão JPG → PDF
+        secondary_button_frame = Frame(main_frame, bg='#F5F5F5')
+        secondary_button_frame.pack(fill='x', pady=(0, 15))
+        
+        # Botão JPG → PDF (largura total)
+        self.btn_pdf = Button(secondary_button_frame,
+                             text="📄  JPG → PDF",
                              font=('Segoe UI', 10, 'bold'),
                              bg='#FF9800',
                              fg='white',
                              activebackground='#F57C00',
                              activeforeground='white',
                              relief='flat',
-                             padx=15,
+                             padx=20,
                              pady=8,
                              cursor='hand2',
                              command=self.convert_jpg_to_pdf)
-        self.btn_pdf.pack(side='left', padx=(5, 0), expand=True, fill='x')
+        self.btn_pdf.pack(fill='x')
         
-        # Botão Atualizar Token
-        self.btn_token = Button(button_frame,
-                               text="🔑 Token",
-                               font=('Segoe UI', 10, 'bold'),
-                               bg='#9E9E9E',
-                               fg='white',
-                               activebackground='#757575',
-                               activeforeground='white',
-                               relief='flat',
-                               padx=15,
-                               pady=8,
-                               cursor='hand2',
-                               command=self.update_token)
-        self.btn_token.pack(side='left', padx=(5, 0), expand=True, fill='x')
+        # Progress bar com label
+        progress_container = Frame(main_frame, bg='#F5F5F5')
+        progress_container.pack(fill='x', pady=(0, 12))
         
-        # Progress bar
-        self.progress = ttk.Progressbar(main_frame,
+        progress_label = Label(progress_container,
+                              text="Progresso do Upload:",
+                              font=('Segoe UI', 9, 'bold'),
+                              bg='#F5F5F5',
+                              fg='#555555')
+        progress_label.pack(anchor='w', pady=(0, 6))
+        
+        self.progress = ttk.Progressbar(progress_container,
                                        style='Modern.Horizontal.TProgressbar',
-                                       mode='determinate',
-                                       length=580)
-        self.progress.pack(fill='x', pady=(0, 10))
+                                       mode='determinate')
+        self.progress.pack(fill='x')
+        
+        # Frame de status com fundo branco
+        status_frame = Frame(main_frame, bg='#FFFFFF', relief='solid', borderwidth=1)
+        status_frame.pack(fill='x', pady=(0, 12))
         
         # Label de status
-        self.status_label = Label(main_frame,
-                                 text="Status: ⏳ Validando...",
-                                 font=('Segoe UI', 10),
-                                 bg='#F5F5F5',
-                                 fg='#666666',
-                                 anchor='w')
-        self.status_label.pack(fill='x', pady=(0, 5))
+        self.status_label = Label(status_frame,
+                                 text="Status: ⏳ Validando conexão...",
+                                 font=('Segoe UI', 10, 'bold'),
+                                 bg='#FFFFFF',
+                                 fg='#1976D2',
+                                 anchor='w',
+                                 padx=10,
+                                 pady=10)
+        self.status_label.pack(fill='x')
+        
+        # Label para área de log
+        log_title = Label(main_frame,
+                         text="📋 Registro de Atividades:",
+                         font=('Segoe UI', 9, 'bold'),
+                         bg='#F5F5F5',
+                         fg='#555555',
+                         anchor='w')
+        log_title.pack(anchor='w', pady=(0, 6))
         
         # Área de log (texto menor)
-        log_frame = Frame(main_frame, bg='#F5F5F5')
+        log_frame = Frame(main_frame, bg='#FAFAFA', relief='solid', borderwidth=1)
         log_frame.pack(fill='both', expand=True)
         
-        log_scroll = Scrollbar(log_frame)
+        log_scroll = Scrollbar(log_frame, bg='#FAFAFA')
         log_scroll.pack(side='right', fill='y')
         
         self.log_text = Text(log_frame,
-                            height=6,
-                            font=('Consolas', 8),
+                            height=15,
+                            font=('Consolas', 9),
                             bg='#FAFAFA',
                             fg='#333333',
-                            relief='solid',
-                            borderwidth=1,
+                            relief='flat',
+                            borderwidth=0,
+                            padx=10,
+                            pady=10,
                             yscrollcommand=log_scroll.set)
         self.log_text.pack(fill='both', expand=True)
         log_scroll.config(command=self.log_text.yview)
@@ -586,8 +653,8 @@ class DropboxPDFApp:
                         
                         # Substituir token (encontrar linha DROPBOX_TOKEN)
                         import re
-                        pattern = r'DROPBOX_TOKEN = "[^"]+"'
-                        new_line = f'DROPBOX_TOKEN = "{new_token}"'
+                        pattern = r'DROPBOX_TOKEN = "sl.u.AGRUDT7EkXJRh0ox7SpL47XpgFiZOX6PBGsKqLjBt9B3LaytgBanDzx9AEBddKIBcQpe9CAWLKfilHJ87BBFSOJEU2shOki40o9nDj6QzPCCnpSL1FMm0-1_hrghc_h6XV9IahxEyIBrRnjvAMdGxExgn_mWMlaMiIeX4ex7TKHxX1PSMf8jX3ECQk6lzYHNneHNXJaKLG1zX6H0x_XJZr_lzoKoz-lEkN8YiGWZLTHW8MbH2yvYFHUKwWGl0-j3-W6o5ExnNE-T_qZ-7nZCY6M8sljnfMYtpIXDBwS40cnGDpK5XVClqtYCrsis_eny4idJHG3WcArW7yG43l37VggEibGvqOyyzoz5HjLleBxnjvBzi7BQ_kM0VHq-bkMUp6t01Oq9nMQ94VdJZbj68sVvnftoufNb6ETrdsxyYNHqZkScf_VjPDPfSD0_r887d-EGqpOLcs9WftmH3NgyYjcnkXgI2zIjCnCN29E0_262OfYJQy9XXcPwdmU269DFxKbQPhOiiAv_O3bG356nqcG4QWXvwmQvUO_WxzJG05T9VotCX282E0DmwWOJkKjepY8EyLkuZZeLWz3ZyAMScfoiaq_dlLetgk48DsziLNfJstftIjBYa2mouUVeGLnrBhzFv65NuUpBq9Hc3LG-K45-8Pn_JGHx7Ork-eQwvME_PONeAxXe90JWeMFe08_Na06Mxw44TuReNpgIXGZPjKgyxRjxRQw5blMwyKNbFiAtQi5u1Cx3nPdmYAo-mQKxxt3WgODiBws_GpimQ9z0kjRHuS2yrIQ-nOtsan56eR7YozKqdFyn1dEYcloBXW7CAUtCOO4uNq2vaJ4KU5JAPnAn43Tq8DFoFwm1yN81AQOS4aKsX8ZNAtxjNUGR1B27g5o_pxGxCr8nOWjkA2CJyRINhwG7gEXtZheOchk1nDJQuaNvbIhGIY7SlGhSgoMWKRT6_zfuaP9PrIBWX8N6Xay9j2oqC5V_BfUq548wYIdF-n68cwX5o7wv12euMS_EEemOOKvG_vlr_DGrFXJB_ibXLRxfaEGL8Sa-eFJqV8UY9HgEu2Jw2ODPpVxNSylOIJDNwZfMQ9Pw_EQsqLUlJs2ZvRYGtKPiDpSYww2yEa2dHOWI2ZuzxuAIE4gUTnlOrkz-5Bqv2k-sV2GLcqpxucxGuhEr9KGFh3L8pmm8EVXSUhevs5n0Z1MA5-gY1NRItQ3E7bEGmmZqXGnry0yS7wtq0MuldKUBPOFwclPhUxNYjxx1gwJuSTWMl9EQ88y065wduT7iQRBwRRp7lcGn3U4Kv-4aJ83u12N2kppqFTcLUtWdxXuVZuaf9kPWLiz5i3I"]+"'
+                        new_line = f'DROPBOX_TOKEN = "sl.u.AGRUDT7EkXJRh0ox7SpL47XpgFiZOX6PBGsKqLjBt9B3LaytgBanDzx9AEBddKIBcQpe9CAWLKfilHJ87BBFSOJEU2shOki40o9nDj6QzPCCnpSL1FMm0-1_hrghc_h6XV9IahxEyIBrRnjvAMdGxExgn_mWMlaMiIeX4ex7TKHxX1PSMf8jX3ECQk6lzYHNneHNXJaKLG1zX6H0x_XJZr_lzoKoz-lEkN8YiGWZLTHW8MbH2yvYFHUKwWGl0-j3-W6o5ExnNE-T_qZ-7nZCY6M8sljnfMYtpIXDBwS40cnGDpK5XVClqtYCrsis_eny4idJHG3WcArW7yG43l37VggEibGvqOyyzoz5HjLleBxnjvBzi7BQ_kM0VHq-bkMUp6t01Oq9nMQ94VdJZbj68sVvnftoufNb6ETrdsxyYNHqZkScf_VjPDPfSD0_r887d-EGqpOLcs9WftmH3NgyYjcnkXgI2zIjCnCN29E0_262OfYJQy9XXcPwdmU269DFxKbQPhOiiAv_O3bG356nqcG4QWXvwmQvUO_WxzJG05T9VotCX282E0DmwWOJkKjepY8EyLkuZZeLWz3ZyAMScfoiaq_dlLetgk48DsziLNfJstftIjBYa2mouUVeGLnrBhzFv65NuUpBq9Hc3LG-K45-8Pn_JGHx7Ork-eQwvME_PONeAxXe90JWeMFe08_Na06Mxw44TuReNpgIXGZPjKgyxRjxRQw5blMwyKNbFiAtQi5u1Cx3nPdmYAo-mQKxxt3WgODiBws_GpimQ9z0kjRHuS2yrIQ-nOtsan56eR7YozKqdFyn1dEYcloBXW7CAUtCOO4uNq2vaJ4KU5JAPnAn43Tq8DFoFwm1yN81AQOS4aKsX8ZNAtxjNUGR1B27g5o_pxGxCr8nOWjkA2CJyRINhwG7gEXtZheOchk1nDJQuaNvbIhGIY7SlGhSgoMWKRT6_zfuaP9PrIBWX8N6Xay9j2oqC5V_BfUq548wYIdF-n68cwX5o7wv12euMS_EEemOOKvG_vlr_DGrFXJB_ibXLRxfaEGL8Sa-eFJqV8UY9HgEu2Jw2ODPpVxNSylOIJDNwZfMQ9Pw_EQsqLUlJs2ZvRYGtKPiDpSYww2yEa2dHOWI2ZuzxuAIE4gUTnlOrkz-5Bqv2k-sV2GLcqpxucxGuhEr9KGFh3L8pmm8EVXSUhevs5n0Z1MA5-gY1NRItQ3E7bEGmmZqXGnry0yS7wtq0MuldKUBPOFwclPhUxNYjxx1gwJuSTWMl9EQ88y065wduT7iQRBwRRp7lcGn3U4Kv-4aJ83u12N2kppqFTcLUtWdxXuVZuaf9kPWLiz5i3I"'
                         
                         if re.search(pattern, content):
                             new_content = re.sub(pattern, new_line, content)
