@@ -1,0 +1,6 @@
+dropbox>=11.36.2
+Pillow>=10.4.0
+tkinterdnd2>=0.3.0
+pyinstaller>=6.3.0
+wrapt>=1.16.0
+requests>=2.31.0
